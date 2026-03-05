@@ -182,8 +182,8 @@ After registering the static middleware, visit `http://localhost:8080`. Because 
 ### Step 6 — Deploy to Render
 
 > ✅ You will know that you've completed this step when you can share a live Render URL with your instructor and the Quote Gallery loads and works correctly.
-
-**Push your code to GitHub first:**
+> https://swe-5-2-express-middleware-gjromero6906.onrender.com
+> **Push your code to GitHub first:**
 
 ```sh
 git add -A
@@ -191,7 +191,7 @@ git commit -m "Complete express and middleware assignment"
 git push
 ```
 
-Then deploy on Render using [these instructions](https://marcylabschool.gitbook.io/marcy-lab-school-docs/mod-5-servers/5-middleware-static-assets#deploying-web-server-to-render). 
+Then deploy on Render using [these instructions](https://marcylabschool.gitbook.io/marcy-lab-school-docs/mod-5-servers/5-middleware-static-assets#deploying-web-server-to-render).
 
 In a few minutes your server will be live. Visit the Render URL — you should see the full Quote Gallery just like on localhost.
 
